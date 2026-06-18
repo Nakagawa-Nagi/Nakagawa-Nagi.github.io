@@ -36,7 +36,6 @@
   
   
   <title>JLPT考试注意事项 | NaGi | 传播经验-分享快乐</title><meta name="robots" content="noindex">
-
   
 <meta name="generator" content="Hexo 6.3.0"></head>
 <head1>
@@ -319,7 +318,26 @@
       <div class="container nopadding-x-md" id="board-ctn">
         <div id="board">
           <article class="post-content mx-auto">
+          
             <!-- SEO header -->
+              <script>(function() {
+                var times = document.getElementsByTagName('time');
+                if (times.length === 0) { return; }
+                var posts = document.getElementsByClassName('post-content');
+                if (posts.length === 0) { return; }
+
+                var pubTime = new Date(times[0].dateTime);  /* 文章发布时间戳 */
+                var now = Date.now()  /* 当前时间戳 */
+                var interval = parseInt(now - pubTime)
+                /* 发布时间超过指定时间（毫秒） */
+                if (interval > 3600*24*30*1000){
+                  var days = parseInt(interval / 86400000)
+                  posts[0].innerHTML = '<div class="note note-warning" style="font-size:0.9rem"><p>' +
+                    '<div class="h6">文章时效性提示</div><p>这是一篇发布于 ' + days + ' 天前的文章，部分信息可能已发生改变，请注意甄别。' +
+                    '</p></p></div>' + posts[0].innerHTML;
+                }
+                })();
+              </script>
             <h1 style="display: none">JLPT考试注意事项</h1>
             
               <p class="note note-info">
@@ -448,7 +466,7 @@
       Fluid.utils.createCssLink('/css/gitalk.css')
       Fluid.utils.createScript('https://lib.baomitu.com/gitalk/1.8.0/gitalk.min.js', function() {
         var options = Object.assign(
-          {"clientID":"61f92709ecd2d72a209d","clientSecret":"5fd0af4cb08b6ec7cdd11d42f52e2625c1e1ca90","repo":"CHinaTsu-cus","owner":"Nakagawa-Chinatsu","admin":["Nakagawa-Chinatsu"],"language":"zh-CN","labels":["Discussions"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":true,"proxy":"https://shielded-brushlands-08810.herokuapp.com/https://github.com/login/oauth/access_token"},
+          {"clientID":"Ov23li7s06ES9xlZlaPK","clientSecret":"ca0d7e5c87a66aadc95f80a9087b9d0153d1b980","repo":"nagiblog-cus","owner":"Nakagawa-Nagi","admin":["Nakagawa-Nagi"],"language":"zh-CN","labels":["Discussions"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":true},
           {
             id: 'f9994309b04cd669b35598e34df8736f'
           }
