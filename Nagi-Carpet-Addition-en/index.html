@@ -1,0 +1,882 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="apple-touch-icon" sizes="76x76" href="/img/fluid.png">
+  <link rel="icon" href="/img/fluid.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#00BFFF">
+  <meta name="author" content="Nakagawa-Nagi">
+  <meta name="keywords" content="中川,中川-凪,中川凪,博客,个人网站,经验分享,帮助">
+  
+    <meta name="description" content="Chinese Version: &#x2F;Nagi-Carpet-Addition-zh&#x2F; IntroductionThis is the official documentation for Nagi-Carpet-Addition. You can refer to this documentation for any questions. If you still have">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nagi-Carpet-Addition Document">
+<meta property="og:url" content="http://nagi.blog.icsin.top/Nagi-Carpet-Addition-en/">
+<meta property="og:site_name" content="NaGi | 传播经验-分享知识">
+<meta property="og:description" content="Chinese Version: &#x2F;Nagi-Carpet-Addition-zh&#x2F; IntroductionThis is the official documentation for Nagi-Carpet-Addition. You can refer to this documentation for any questions. If you still have">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-12-29T10:21:47.000Z">
+<meta property="article:modified_time" content="2026-12-29T11:49:23.005Z">
+<meta property="article:author" content="Nakagawa-Nagi">
+<meta property="article:tag" content="中川,中川-凪,中川凪,博客,个人网站,经验分享,帮助">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+    <meta name="referrer" content="no-referrer-when-downgrade">
+  
+  
+  <title>Nagi-Carpet-Addition Document | NaGi | 传播经验-分享知识</title>
+  
+<meta name="generator" content="Hexo 6.3.0"></head>
+<head1>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
+
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/github-markdown-css/4.0.0/github-markdown.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/hint.css/2.7.0/hint.min.css" />
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1749284_hj8rtnfg7um.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/font_1736178_lbnruvf0jn.css">
+
+
+<link  rel="stylesheet" href="/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
+  
+
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"nagi.blog.icsin.top","root":"/","version":"1.9.4","typing":{"enable":true,"typeSpeed":50,"cursorChar":"-","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"always","icon":"§"},"progressbar":{"enable":false,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100,"trickle":true}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":5},"lazyload":{"enable":false,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":"flase","baidu":null,"google":null,"gtag":null,"tencent":{"sid":null,"cid":null},"woyaola":21693061,"cnzz":null,"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false}},"search_path":"/local-search.xml"};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="/js/utils.js" ></script>
+  <script  src="/js/color-schema.js" ></script>
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    <!-- 51.la Analytics -->
+    <script async>
+      if (!Fluid.ctx.dnt) {
+        Fluid.utils.createScript('//js.users.51.la/21693061.js');
+      }
+    </script>
+  
+
+  
+
+  
+
+
+  <link  rel="stylesheet" href="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+</head1>
+
+
+<body>
+
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>Na-Gi</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/">
+                <i class="iconfont icon-tags-fill"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/">
+                <i class="iconfont icon-user-fill"></i>
+                <span>NaGi</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/links/">
+                <i class="iconfont icon-link-fill"></i>
+                <span>友链</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('https://s1.ax1x.com/2023/06/22/pCJ15tK.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.6)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="Nagi-Carpet-Addition Document"></span>
+          
+        </div>
+
+        
+          
+  <div class="mt-3">
+    
+    
+      <span class="post-meta">
+        <i class="iconfont icon-date-fill" aria-hidden="true"></i>
+        <time datetime="2026-12-29 18:21" pubdate>
+          2026年12月29日 晚上
+        </time>
+      </span>
+    
+  </div>
+
+  <div class="mt-1">
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-chart"></i>
+        
+          6k 字
+        
+      </span>
+    
+
+    
+      <span class="post-meta mr-2">
+        <i class="iconfont icon-clock-fill"></i>
+        
+        
+        
+          76 分钟
+        
+      </span>
+    
+
+    
+    
+      
+        <span id="busuanzi_container_page_pv" style="display: none">
+          <i class="iconfont icon-eye" aria-hidden="true"></i>
+          <span id="busuanzi_value_page_pv"></span> 次
+        </span>
+        
+      
+    
+  </div>
+
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+</div>
+<div id="aplayer"></div>
+  </header>
+  <div class="pjaxx">
+
+  <main>
+    
+      
+
+<div class="container-fluid nopadding-x">
+  <div class="row nomargin-x">
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar category-bar" style="margin-right: -1rem">
+    
+
+
+
+
+
+<div class="category-list">
+  
+  
+</div>
+
+
+  </aside>
+
+
+    </div>
+
+    <div class="col-lg-8 nopadding-x-md">
+      <div class="container nopadding-x-md" id="board-ctn">
+        <div id="board">
+          <article class="post-content mx-auto">
+          
+            <!-- SEO header -->
+              <script>(function() {
+                var times = document.getElementsByTagName('time');
+                if (times.length === 0) { return; }
+                var posts = document.getElementsByClassName('post-content');
+                if (posts.length === 0) { return; }
+
+                var pubTime = new Date(times[0].dateTime);  /* 文章发布时间戳 */
+                var now = Date.now()  /* 当前时间戳 */
+                var interval = parseInt(now - pubTime)
+                /* 发布时间超过指定时间（毫秒） */
+                if (interval > 3600*24*30*1000){
+                  var days = parseInt(interval / 86400000)
+                  posts[0].innerHTML = '<div class="note note-warning" style="font-size:0.9rem"><p>' +
+                    '<div class="h6">文章时效性提示</div><p>这是一篇发布于 ' + days + ' 天前的文章，部分信息可能已发生改变，请注意甄别。' +
+                    '</p></p></div>' + posts[0].innerHTML;
+                }
+                })();
+              </script>
+            <h1 style="display: none">Nagi-Carpet-Addition Document</h1>
+            
+              <p class="note note-info">
+                
+                  
+                    本文最后更新于：2026年12月29日 晚上
+                  
+                
+              </p>
+            
+            
+              <div class="markdown-body">
+                
+                <span id="more"></span>
+
+<p>Chinese Version: &#x2F;Nagi-Carpet-Addition-zh&#x2F;</p>
+<h1 id="Introduction"><a href="#Introduction" class="headerlink" title="Introduction"></a>Introduction</h1><p>This is the official documentation for Nagi-Carpet-Addition.</p>
+<p>You can refer to this documentation for any questions. If you still have questions after reading it, please submit an issue.</p>
+<p>You can use the global search feature to locate specific content.</p>
+<h1 id="Rules"><a href="#Rules" class="headerlink" title="Rules"></a>Rules</h1><h4 id="Ender-Pearl-Accelerated-Falling-NDropUnlimitedSpeed"><a href="#Ender-Pearl-Accelerated-Falling-NDropUnlimitedSpeed" class="headerlink" title="Ender Pearl Accelerated Falling (NDropUnlimitedSpeed)"></a>Ender Pearl Accelerated Falling (NDropUnlimitedSpeed)</h4><p>When an ender pearl’s X and Z coordinates remain unchanged for a period of time (accurate to 0.0001, rounded half-up) while its Y coordinate continuously decreases, its falling speed is boosted to 4000 blocks&#x2F;s (at 20 TPS).</p>
+<p>When an accelerated pearl reaches <code>258&lt;=y&lt;458</code>, it restores vanilla falling behavior to prevent the player from teleporting mid-air.</p>
+<ul>
+<li><p>Type: <code>boolean</code></p>
+</li>
+<li><p>Unit: <code>gt</code></p>
+</li>
+<li><p>Default: <code>0</code></p>
+</li>
+<li><p>Options: <code>0</code>,<code>400</code>,<code>800</code></p>
+</li>
+<li><p>Categories: <code>Nagi</code>, <code>feature</code></p>
+</li>
+</ul>
+<h4 id="Player-Ender-Pearl-Chunk-Loading-NEnderPearlChunkLoading"><a href="#Player-Ender-Pearl-Chunk-Loading-NEnderPearlChunkLoading" class="headerlink" title="Player Ender Pearl Chunk Loading (NEnderPearlChunkLoading)"></a>Player Ender Pearl Chunk Loading (NEnderPearlChunkLoading)</h4><p>Ender pearls thrown by players will conditionally load their current or nearby chunks.</p>
+<p>This rule is referenced, backported, and modified from the 1.21.2+ ender pearl self-loading mechanism, without modifying other ender pearl mechanics.</p>
+<p>Note:</p>
+<ul>
+<li><p>May cause lag.</p>
+</li>
+<li><p>Pearls with <code>y&lt;258</code> or next-tick <code>y&lt;258</code> will load terrain; if they fly through unexplored chunks, this can significantly increase world save size.</p>
+</li>
+<li><p>When using this rule, please disable Carpet Extra’s ender pearl chunk loading and remove the PearlTickets mod.</p>
+</li>
+</ul>
+<details>
+<summary>Detailed Mechanics</summary>
+
+<h3 id="Detailed-Mechanics"><a href="#Detailed-Mechanics" class="headerlink" title="Detailed Mechanics"></a>Detailed Mechanics</h3><h5 id="1-Eligibility-amp-Maintenance-Conditions"><a href="#1-Eligibility-amp-Maintenance-Conditions" class="headerlink" title="1. Eligibility &amp; Maintenance Conditions"></a>1. Eligibility &amp; Maintenance Conditions</h5><p>An ender pearl is tracked and kept active by this rule only when all of the following conditions are met:</p>
+<blockquote>
+<p>The rule <code>NEnderPearlChunkLoading</code> is enabled (<code>true</code>).</p>
+<p>The ender pearl entity is alive (<code>isAlive()</code>).</p>
+<p>The pearl’s owner (<code>getOwner()</code>) is an online player entity in the same dimension (<code>ServerPlayer</code>, including online Carpet fake players).</p>
+</blockquote>
+<ul>
+<li><p>If the owner logs out, changes dimensions, or the pearl dies&#x2F;is removed, tracking terminates immediately and tickets&#x2F;self-ticking are no longer maintained (unlike vanilla 1.21.2+, pearls are not saved with player data or restored on relog).</p>
+</li>
+<li><p>When the rule is disabled or the server shuts down, internal tracking state is cleared immediately.</p>
+</li>
+</ul>
+<h5 id="2-Operating-Modes-amp-Selection-Rules"><a href="#2-Operating-Modes-amp-Selection-Rules" class="headerlink" title="2. Operating Modes &amp; Selection Rules"></a>2. Operating Modes &amp; Selection Rules</h5><p>After each pearl tick, the mod determines the pearl’s mode in the following priority order (heights below use standard 1.17.1 dimensions with <code>getMaxBuildHeight() = 256</code> as an example; the actual code computes <code>getMaxBuildHeight() + 2</code>):</p>
+<ol>
+<li>Special-State Fallback to <code>NORMAL</code> (Highest Priority)</li>
+</ol>
+<p>If a pearl is in any of the following states, it ignores altitude and velocity and is forced into Standard Strong-Loading Mode (<code>NORMAL</code>):</p>
+<ul>
+<li><p>Riding another entity (<code>isPassenger()</code>)</p>
+</li>
+<li><p>Carrying passengers (<code>isVehicle()</code>)</p>
+</li>
+<li><p>Has no gravity (<code>isNoGravity()</code>)</p>
+</li>
+<li><p>Touching water (<code>isInWater()</code>)</p>
+</li>
+<li><p>High-Altitude No-Ticket Mode (<code>SKY</code>)</p>
+</li>
+</ul>
+<p><strong>Condition</strong>: None of the special states above apply, and <code>y + min(0, vy) &gt;= getMaxBuildHeight() + 2</code> (in standard dimensions: current <code>y &gt;= 258</code>, and when falling, next-tick projected <code>y + vy &gt;= 258</code>).</p>
+<p><strong>Loading Behavior</strong>:</p>
+<ul>
+<li><p>Adds no chunk tickets, does not load or generate terrain along the path, and does not increase world save size.</p>
+</li>
+<li><p>Resets the dimension’s idle timer to keep the dimension active.</p>
+</li>
+<li><p>When the pearl’s current position is not in a vanilla entity-ticking chunk, the mod directly ticks the pearl during each <code>ServerLevel.tick</code> before <code>tickBlockEntities()</code> executes.</p>
+</li>
+</ul>
+<ol start="2">
+<li><strong>Low-Altitude High-Speed Transit Mode (<code>TRANSIT</code>)</strong></li>
+</ol>
+<p><strong>Condition</strong>: Does not meet <code>SKY</code> conditions (in standard dimensions: <code>y &lt; 258</code> or next-tick <code>y + vy &lt; 258</code>), and horizontal speed satisfies <code>4 &lt;= sqrt(vx² + vz²) &lt;= 1024</code> blocks&#x2F;gt.</p>
+<p><strong>Loading Behavior</strong>:</p>
+<ul>
+<li>Adds a short-lived level 33 border ticket (<code>nagi_transit</code>, radius <code>0</code>, timeout <code>3 gt</code>) to the pearl’s current chunk, loading terrain only without directly triggering vanilla block&#x2F;entity ticking; the pearl itself is likewise ticked by the mod before <code>tickBlockEntities()</code>.</li>
+</ul>
+<p><strong>Lookahead Preloading &amp; Synchronization</strong>: Before executing the next tick, the mod issues <code>nagi_transit</code> (level 33, <code>3 gt</code>) tickets chunk-by-chunk along the sub-build-height flight ray for that tick, waiting for at most <code>4</code> unready chunks concurrently. The pearl is only allowed to advance that tick once both the terrain and entity sections of all traversed chunks as well as the entities in the pearl’s current chunk are fully loaded; while unready, progression pauses and the current chunk’s ticket is continuously refreshed to prevent tunneling through blocks or missing collisions.</p>
+<div class="note note-warn">
+            <p><strong>Note</strong>: This mode loads&#x2F;generates terrain chunks along the flight path; flying through unexplored areas will significantly increase world save size.</p>
+          </div>
+
+<pre><code class="hljs">3. **Standard Strong-Loading Mode (`NORMAL`)**
+</code></pre>
+<p><strong>Condition</strong>: Does not meet <code>SKY</code> conditions and horizontal speed is <code>&lt; 4</code> blocks&#x2F;gt or <code>&gt; 1024</code> blocks&#x2F;gt; or triggers one of the special states in Rule 1.</p>
+<p><strong>Loading Behavior</strong>:</p>
+<ul>
+<li><p>Adds a level 31 strong-loading ticket (<code>nagi_ender_pearl</code>, radius <code>2</code>: center chunk level 31 entity-ticking, 3×3 level 32 block-ticking, 5×5 level 33 border-loading, timeout <code>40 gt</code>) to the pearl’s current chunk.</p>
+</li>
+<li><p>Refreshes the ticket and resets the dimension’s idle timer when switching modes, crossing chunks, or after <code>39 gt</code> since the last refresh.</p>
+</li>
+<li><p>If the pearl has just entered a new chunk and is waiting for takeover, automatically renews the ticket every <code>39 gt</code> up to <code>7</code> retries.</p>
+</li>
+</ul>
+<h5 id="3-Safeguards-amp-Compatibility"><a href="#3-Safeguards-amp-Compatibility" class="headerlink" title="3. Safeguards &amp; Compatibility"></a>3. Safeguards &amp; Compatibility</h5><ul>
+<li><p>Entity-Chunk Unload Protection: When a pearl is in <code>SKY</code>, <code>TRANSIT</code>, or takeover-waiting <code>NORMAL</code> mode, if vanilla attempts to unload the pearl’s entity chunk, the mod intercepts the unload, saves the entity chunk data first, and defers unloading; once the pearl leaves or exits protection, normal unloading resumes automatically.</p>
+</li>
+<li><p>Stall Timeout Cleanup: If a pearl makes no tick progress for more than <code>313 gt</code> and prepares no new traversed chunks in <code>TRANSIT</code> mode, it is automatically removed from tracking to prevent permanent stalls.</p>
+</li>
+<li><p>Command Selector Visibility: When a pearl is in a hidden flight state outside the vanilla entity index (while alive with <code>tickCount &gt; 0</code>), entity selectors targeting ender pearls on the main thread (such as <code>@e[type=minecraft:ender_pearl]</code>) will still select it properly.</p>
+</li>
+<li><p>Respects Carpet Tick Freeze: When <code>/tick freeze</code> is active (<code>TickSpeed.process_entities == false</code>), the mod stops driving <code>SKY</code>&#x2F;<code>TRANSIT</code> pearl flight.</p>
+</li>
+<li><p>Conflict Notice: When enabling this rule, please disable Carpet Extra’s <code>enderPearlChunkLoading</code> and remove the <code>PearlTickets</code> mod to avoid conflicts between multiple pearl-loading implementations.</p>
+</li>
+</ul>
+</details>
+
+<ul>
+<li><p>Type: <code>boolean</code></p>
+</li>
+<li><p>Default: <code>false</code></p>
+</li>
+<li><p>Options: <code>false</code>, <code>true</code></p>
+</li>
+<li><p>Categories: <code>Nagi</code>, <code>feature</code></p>
+</li>
+</ul>
+<h2 id="Merge-Explosion-mergeExplosion"><a href="#Merge-Explosion-mergeExplosion" class="headerlink" title="Merge Explosion (mergeExplosion)"></a>Merge Explosion (mergeExplosion)</h2><p>For this rule, please refer to <a target="_blank" rel="noopener" href="https://github.com/Melationin/ROF-Carpet-Addition/blob/MCP/docs/en_us/rules.md#mergeexplosion">ROF-Carpet-Addition: mergeExplosion</a></p>
+<h2 id="Merge-TNT-Next-mergeTNTNext"><a href="#Merge-TNT-Next-mergeTNTNext" class="headerlink" title="Merge TNT Next (mergeTNTNext)"></a>Merge TNT Next (mergeTNTNext)</h2><p>For this rule, please refer to <a target="_blank" rel="noopener" href="https://github.com/Melationin/ROF-Carpet-Addition/blob/MCP/docs/en_us/rules.md#mergetntnext">ROF-Carpet-Addition: mergeTNTNext</a></p>
+<h2 id="Optimized-Explosion-optimizedExplosion"><a href="#Optimized-Explosion-optimizedExplosion" class="headerlink" title="Optimized Explosion (optimizedExplosion)"></a>Optimized Explosion (optimizedExplosion)</h2><p>For this rule, please refer to <a target="_blank" rel="noopener" href="https://github.com/Melationin/ROF-Carpet-Addition/blob/MCP/docs/en_us/rules.md#optimizedexplosion">ROF-Carpet-Addition: optimizedExplosion</a></p>
+<h2 id="TNT-Packet-Optimization-tntPacketOptimization"><a href="#TNT-Packet-Optimization-tntPacketOptimization" class="headerlink" title="TNT Packet Optimization (tntPacketOptimization)"></a>TNT Packet Optimization (tntPacketOptimization)</h2><p>For this rule, please refer to <a target="_blank" rel="noopener" href="https://github.com/Melationin/ROF-Carpet-Addition/blob/MCP/docs/en_us/rules.md#tntpacketoptimization">ROF-Carpet-Addition: tntPacketOptimization</a></p>
+
+                
+              </div>
+            
+            <hr/>
+            <div>
+              <div class="post-metas my-3">
+  
+  
+</div>
+
+
+              
+  
+
+  <div class="license-box my-3">
+    <div class="license-title">
+      <div>Nagi-Carpet-Addition Document</div>
+      <div>http://nagi.blog.icsin.top/Nagi-Carpet-Addition-en/</div>
+    </div>
+    <div class="license-meta">
+      
+        <div class="license-meta-item">
+          <div>作者</div>
+          <div>Nakagawa-Nagi</div>
+        </div>
+      
+      
+        <div class="license-meta-item license-meta-date">
+          <div>发布于</div>
+          <div>2026年12月29日</div>
+        </div>
+      
+      
+      
+        <div class="license-meta-item">
+          <div>许可协议</div>
+          <div>
+            
+              
+              
+                <a target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="BY - 署名">
+                    <i class="iconfont icon-by"></i>
+                  </span>
+                </a>
+              
+                <a target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="NC - 非商业性使用">
+                    <i class="iconfont icon-nc"></i>
+                  </span>
+                </a>
+              
+                <a target="_blank" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+                  <span class="hint--top hint--rounded" aria-label="SA - 相同方式共享">
+                    <i class="iconfont icon-sa"></i>
+                  </span>
+                </a>
+              
+            
+          </div>
+        </div>
+      
+    </div>
+    <div class="license-icon iconfont"></div>
+  </div>
+
+
+
+              
+                <div class="post-prevnext my-3">
+                  <article class="post-prev col-6">
+                    
+                    
+                  </article>
+                  <article class="post-next col-6">
+                    
+                    
+                      <a href="/Nagi-Carpet-Addition-zh/" title="Nagi-Carpet-Addition文档">
+                        <span class="hidden-mobile">Nagi-Carpet-Addition文档</span>
+                        <span class="visible-mobile">下一篇</span>
+                        <i class="iconfont icon-arrowright"></i>
+                      </a>
+                    
+                  </article>
+                </div>
+              
+            </div>
+
+            
+  
+  
+    <article id="comments">
+      
+  <div id="gitalk-container"></div>
+  <script type="text/javascript">
+    Fluid.utils.loadComments('#gitalk-container', function() {
+      Fluid.utils.createCssLink('/css/gitalk.css')
+      Fluid.utils.createScript('https://lib.baomitu.com/gitalk/1.8.0/gitalk.min.js', function() {
+        var options = Object.assign(
+          {"clientID":"Ov23limxEx8ZrCz1bXLh","clientSecret":"0e8c0e69590f4cce5fe4f645b1b14403b1b09e6c","repo":"CHinaTsu-cus","owner":"Nakagawa-Nagi","admin":["Nakagawa-Nagi"],"language":"zh-CN","labels":["Discussions"],"perPage":10,"pagerDirection":"last","distractionFreeMode":false,"createIssueManually":true},
+          {
+            id: '2178d4f51cb8da651317ee41522d084b'
+          }
+        )
+        var gitalk = new Gitalk(options);
+        gitalk.render('gitalk-container');
+      });
+    });
+  </script>
+  <noscript>Please enable JavaScript to view the comments</noscript>
+
+
+    </article>
+  
+
+
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="side-col d-none d-lg-block col-lg-2">
+      
+  <aside class="sidebar" style="margin-left: -1rem">
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+  </aside>
+
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       S-Designed By - <a href="https://icsin.top" target="_blank" rel="nofollow noopener"><span>ICSIN</span></a> </br>祸兮福所倚，福兮祸所伏 </br>ICS Industrialism Coalition <script type="text/javascript" src="https://js.users.51.la/21693061.js"></script> 
+    </div>
+  
+  
+    <div class="statistics">
+  
+  
+
+  
+    
+      <span id="busuanzi_container_site_pv" style="display: none">
+        总访问量 
+        <span id="busuanzi_value_site_pv"></span>
+         次
+      </span>
+    
+    
+      <span id="busuanzi_container_site_uv" style="display: none">
+        总访客数 
+        <span id="busuanzi_value_site_uv"></span>
+         人
+      </span>
+    
+    
+  
+</div>
+
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+
+<script  src="https://lib.baomitu.com/jquery/3.6.0/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+<script src="https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.min.js"></script>
+<script src="../../js/Pjax.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.18.2/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    window.tocbot.init(Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc));
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/anchor-js/4.3.1/anchor.min.js', function() {
+    window.anchors.options = {
+      placement: CONFIG.anchorjs.placement,
+      visible  : CONFIG.anchorjs.visible
+    };
+    if (CONFIG.anchorjs.icon) {
+      window.anchors.options.icon = CONFIG.anchorjs.icon;
+    }
+    var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+    var res = [];
+    for (var item of el) {
+      res.push('.markdown-body > ' + item.trim());
+    }
+    if (CONFIG.anchorjs.placement === 'left') {
+      window.anchors.options.class = 'anchorjs-link-left';
+    }
+    window.anchors.add(res.join(', '));
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('anchors' in window) {
+        anchors.removeAll();
+        var el = (CONFIG.anchorjs.element || 'h1,h2,h3,h4,h5,h6').split(',');
+        var res = [];
+        for (var item of el) {
+          res.push('.markdown-body > ' + item.trim());
+        }
+        if (CONFIG.anchorjs.placement === 'left') {
+          anchors.options.class = 'anchorjs-link-left';
+        }
+        anchors.add(res.join(', '));
+      }
+    });
+  });
+</script>
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js', function() {
+    Fluid.plugins.fancyBox();
+  });
+</script>
+
+
+  <script>Fluid.plugins.imageCaption();</script>
+
+  <script  src="/js/local-search.js" ></script>
+
+  <script defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  
+</div>
+<script src="../../js/AP.js"></script>
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+  <script src="https://lib.baomitu.com/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+</body>
+</html>
